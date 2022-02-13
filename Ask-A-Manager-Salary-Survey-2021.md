@@ -12,7 +12,8 @@ En el presente Wiki se puede encontrar el acceso al Dashboard que resume en cuat
 
 ### 
 
-## Paso a paso en Script de Python
+
+###  Paso a paso en Script de Python
 
 Paso 0. Preliminares
 
