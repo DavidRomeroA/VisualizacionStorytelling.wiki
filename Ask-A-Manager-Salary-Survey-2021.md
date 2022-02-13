@@ -1,4 +1,4 @@
-# Bienvenido al Wiki
+# Bienvenidos al Wiki
 
 ## Introducción
 
