@@ -63,19 +63,19 @@ Los detalles los pueden encontrar en el archivo Cleaning_Visualization.ipynb el 
 
 El resumen de los 15 pasos (automatizados que se deben realizar para lograr la transformación es:
 
-Paso 1: importación de librerías para trabajo en el curso.
-Paso 2 : carga de archivo original.
-Paso 3 : identificar distintos países en la base de datos.
-Paso 4 : mapear a Excel los distintos países y realizar la manipulación manual.
-Paso 5 : leer el archivo manipulado.
-Paso 6 : eliminar los registros que no coincidan con el diccionario creado.
-Paso 7 : identificar distintas ciudades en la base de datos.
-Paso 8: se eliminan aquellas observaciones que no arrojan coincidencias.
-Paso 9: crear una nueva columna con las modificaciones de las ciudades basadas en el diccionario creado.
-Paso 10: limpiar las columnas de salario anual y compensaciones.
-Paso 11: eliminar de la base de datos aquellos registros cuya moneda se defina como 'Other'.
-Paso 12: crear un listado de las  tasas de cambio para las distintas monedas existentes.
-Paso 13: crear las columnas de salario y compensaciones en pesos Colombianos.
-Paso 14: filtrar la base de datos.
-Paso 15: exportar la base de datos filtrada para su visualización usando Google Data Studio
+1. Importación de librerías para trabajo en el curso.
+2. Carga de archivo original.
+3. Identificar distintos países en la base de datos.
+4. Mapear a Excel los distintos países y realizar la manipulación manual.
+5. Leer el archivo manipulado.
+6. Eliminar los registros que no coincidan con el diccionario creado.
+7. Identificar distintas ciudades en la base de datos.
+8. Se eliminan aquellas observaciones que no arrojan coincidencias.
+9. Crear una nueva columna con las modificaciones de las ciudades basadas en el diccionario creado.
+10. Limpiar las columnas de salario anual y compensaciones.
+11. Eliminar de la base de datos aquellos registros cuya moneda se defina como 'Other'.
+12. Crear un listado de las  tasas de cambio para las distintas monedas existentes.
+13. Crear las columnas de salario y compensaciones en pesos Colombianos.
+14. Filtrar la base de datos.
+15. Exportar la base de datos filtrada para su visualización usando Google Data Studio
 
